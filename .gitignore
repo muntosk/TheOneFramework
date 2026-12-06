@@ -105,3 +105,9 @@ fmod_editor.log
 /[Aa]ssets/ThirdParty/Portal2HarunExport/Export/**/*.vmt.meta
 /[Aa]ssets/ThirdParty/Portal2HarunExport/Export/**/*.vtf
 /[Aa]ssets/ThirdParty/Portal2HarunExport/Export/**/*.vtf.meta
+
+# Rider
+.idea/
+
+# Unity crash recovery
+/[Aa]ssets/_Recovery/
