@@ -62,8 +62,5 @@ World scale: 1 Source unit = 0.01905 m (all Portal assets, kit panels and conver
   exist on the desktop PC, so new Portal assets are converted there; the laptop works with what's baked.
 
 Editor tools (menu), all re-runnable, updating assets in place:
-- Tools > Portal 2 > Build Set Dressing — decals, scatter prefabs, remaps converted model materials.
 - Tools > Portal > Build Level Kit — portalable/non-portalable panels, glass, fizzler, platforms, ToxicWater
   (URP water surface + KillZone). Tools > Portal > Replace Water With ToxicWater swaps loose water planes in open scenes.
-- Tools > UI > Build Main Menu Scene / Capture Menu Background (Scene View) — start menu scene.
-- Tools > Portal > Assign Portal 2 Sounds — fills the audio slots on prefabs and scenes.

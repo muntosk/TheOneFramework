@@ -66,7 +66,7 @@ Alleen verplaatst, inhoud is precies zoals de docenten het maakten.
 | Dood / gevaar | `SpawnPoint/KillZone` |
 | Dialoog | `YarnSpinnerFunctions/DialogueKeyControls` |
 | Utilities | `TiledBox`, `TextureScroller`, `DressingScatter`, `HangingCable` |
-| Editor-tools | `PortalLevelKitBuilder`, `Portal2DressingBuilder`, `AssignPortalSounds`, `MainMenuBuilder`, `FixZUpToYUp`, plus de VMT/VTF-importer/baker in `ThirdParty/Portal2HarunExport` |
+| Editor-tools | `PortalLevelKitBuilder` (eenmalige generatoren zijn op 2026-12-06 opgeruimd, staan nog in git), plus de VMT/VTF-importer/baker in `ThirdParty/Portal2HarunExport` |
 
 ### Scripts — Demo (alleen deze game)
 `Escape/`: `ClawGrab`, `Incinerator`, `GameEnding`, `InterruptingDialogueTrigger`, `EscapeYarnCommands` ·

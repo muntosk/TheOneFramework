@@ -93,6 +93,7 @@ Wat uit het framework van de docenten komt en wat zelf gemaakt is: `Doc/Framewor
 | Script | Wat | Gebruik |
 |---|---|---|
 | `MainMenu` | Startscherm | ✅ |
+| `ChamberHUD` | In-game HUD: chamber X / 6, voortgangsbalk, doel + besturing per level (Level_0–6); maakt zichzelf aan | ✅ |
 | `ScreenFade` | Zwarte fade tussen scènes; maakt zichzelf aan | ✅ |
 | `TogglePlayerControls` | Besturing uit tijdens dialoog | 🧩 |
 | `HUDValueUpdate` | HUD-waarde (docent) | 🧪 Demonstration |
@@ -113,10 +114,6 @@ Wat uit het framework van de docenten komt en wat zelf gemaakt is: `Doc/Framewor
 | Script | Menu |
 |---|---|
 | `PortalLevelKitBuilder` | Tools > Portal > Build Level Kit (+ Replace Water With ToxicWater) |
-| `Portal2DressingBuilder` | Tools > Portal 2 > Build Set Dressing |
-| `AssignPortalSounds` | Tools > Portal > Assign Portal 2 Sounds |
-| `MainMenuBuilder` | Tools > UI > Build Main Menu Scene / Capture Menu Background |
-| `FixZUpToYUp` | Zet geïmporteerde modellen rechtop |
 | `DependencyChecker`, `FMODChecker` | Docent: checkt of packages aanwezig zijn |
 
 ---
